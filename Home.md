@@ -8,7 +8,4 @@ This wiki is the main source of documentation for **ACM and ocm** engineer worki
 |------------- -------------------|---------------------|-------------|-------------------------|
 | Introducing RHACM why we build and how could help you | _Upstream first!_  so [open-cluster-management.io is where one could find open source and community   | A step-by-step guide to running RHACM | Detailed technical documentation on RHACM and its six sub-systems |
 
-## Questions or need help?
-
-Check out our [[Talk to us]] page for different ways of getting in touch.
 
